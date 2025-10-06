@@ -18,8 +18,17 @@ Load the program on your Crestron processor, and access the serial ports (send, 
 ## What is currently working ?
 Com Ports, IR Com Ports, Relays, Console PrintLine and Reboot
 
-## Installation and Usage
+## Installation and Usage (Using serial port)
 - Connect the codec to the Crestron Processor using a serial cable (COM1 on the Crestron Processor)
 - Upload the program (cpz file) to your Crestron Processor using Crestron ToolBox
 - Upload the 2 provided macros to your codec
 - Look at the examples
+
+## Installation and Usage (Using SSH)
+- Open in visual studio
+- Change credentials in SimpleSshClient class
+- Compile
+- Upload
+- ???
+- Profit
+- (Will add config file one day)
