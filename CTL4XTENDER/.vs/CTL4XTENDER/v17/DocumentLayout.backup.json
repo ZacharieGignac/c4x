@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|c:\\git\\ctl4xtender\\ctl4xtender\\controlsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|solutionrelative:controlsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\serialport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|solutionrelative:serialport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|c:\\git\\ctl4xtender\\ctl4xtender\\simplesshclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|solutionrelative:simplesshclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\codec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|solutionrelative:codec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\irserialport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|solutionrelative:irserialport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\protocol.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{612DF218-81C2-4737-BDF5-86FCC6CC2B57}|CTL4XTENDER.csproj|solutionrelative:protocol.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SimpleSshClient.cs",
+              "DocumentMoniker": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\SimpleSshClient.cs",
+              "RelativeDocumentMoniker": "SimpleSshClient.cs",
+              "ToolTip": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\SimpleSshClient.cs",
+              "RelativeToolTip": "SimpleSshClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T19:40:33.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRSerialPort.cs",
+              "DocumentMoniker": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\IRSerialPort.cs",
+              "RelativeDocumentMoniker": "IRSerialPort.cs",
+              "ToolTip": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\IRSerialPort.cs",
+              "RelativeToolTip": "IRSerialPort.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAgwJ4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T17:29:37.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Codec.cs",
+              "DocumentMoniker": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\Codec.cs",
+              "RelativeDocumentMoniker": "Codec.cs",
+              "ToolTip": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\Codec.cs",
+              "RelativeToolTip": "Codec.cs",
+              "ViewState": "AgIAABYBAAAAAAAAAAAAwDQBAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T18:28:10.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SerialPort.cs",
+              "DocumentMoniker": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\SerialPort.cs",
+              "RelativeDocumentMoniker": "SerialPort.cs",
+              "ToolTip": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\SerialPort.cs",
+              "RelativeToolTip": "SerialPort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T12:36:50.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "protocol.txt",
+              "DocumentMoniker": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\protocol.txt",
+              "RelativeDocumentMoniker": "protocol.txt",
+              "ToolTip": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\protocol.txt",
+              "RelativeToolTip": "protocol.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-06-02T18:32:20.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ControlSystem.cs",
+              "DocumentMoniker": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\ControlSystem.cs",
+              "RelativeDocumentMoniker": "ControlSystem.cs",
+              "ToolTip": "C:\\GIT\\CTL4XTENDER\\CTL4XTENDER\\ControlSystem.cs",
+              "RelativeToolTip": "ControlSystem.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAA0wLoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T18:25:16.241Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
